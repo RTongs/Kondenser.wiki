@@ -8,7 +8,7 @@
 - Overall architecture
 - Components, how things work together
 
-## Milestone #3 Scene (late July)
+## Milestone #3 Basic Renderer (late July)
 - Draw cube at point
 - Draw sphere at point
 - Point, Vectors, Paths, etc

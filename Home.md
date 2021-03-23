@@ -9,3 +9,4 @@ https://www.gameenginebook.com/
 
 ## Miscellaneous:
 https://github.com/vulkano-rs/vulkano
+https://github.com/bevyengine/bevy

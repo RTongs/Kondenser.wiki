@@ -6,6 +6,7 @@
 
 ## Essential Reading:
 - https://www.gameenginebook.com/
+- https://raw.githubusercontent.com/Overv/VulkanTutorial/master/ebook/Vulkan%20Tutorial%20en.pdf
 
 ## Miscellaneous:
 - https://github.com/vulkano-rs/vulkano

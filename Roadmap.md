@@ -17,8 +17,9 @@
 
 ## Milestone #4 Basic Square/Cube Physics Engine (late September)
 - Basic 2 body collisions
+    - collision mesh
 - Apply simple forces (no friction, etc) to an object
-	- applies a vector to an object
+    - applies a vector to an object
 
 ## Milestone #5 Input
 - Simple input GUI

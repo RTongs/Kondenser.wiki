@@ -5,8 +5,8 @@
 - https://en.wikipedia.org/wiki/Game_engine
 
 ## Essential Reading:
-https://www.gameenginebook.com/
+- https://www.gameenginebook.com/
 
 ## Miscellaneous:
-https://github.com/vulkano-rs/vulkano
-https://github.com/bevyengine/bevy
+- https://github.com/vulkano-rs/vulkano
+- https://github.com/bevyengine/bevy

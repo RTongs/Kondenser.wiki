@@ -28,8 +28,8 @@
 ---
 
 Further possible milestones (in no apparent order)
-- Milestone X Robust Physics Engine
+- Milestone X Implement full kinematics in Physics Engine
 - Milestone X N-body Collisions
-- Milestone X Light
-- Milestone X Audio
-- Milestone X Networking
+- Milestone X Static Lighting
+- Milestone X Mono Audio
+- Milestone X 2-player Networking

@@ -1,5 +1,3 @@
-# Roadmap
-
 ## Milestone #1 Research (late april/may)
 - Book
 - 5-10 Articles

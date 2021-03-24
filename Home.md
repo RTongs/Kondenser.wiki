@@ -16,3 +16,6 @@
 - [Metal API Documentation](https://developer.apple.com/documentation/metal/)
 - [Rust bindings for Metal](https://github.com/gfx-rs/metal-rs)
 - [Example of a Rust based game engine](https://github.com/bevyengine/bevy)
+- Game-Specific Subsystems:
+
+![Game-Specific Subsystems](https://i.imgur.com/sylg3hG.png)

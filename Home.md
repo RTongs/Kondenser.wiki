@@ -3,6 +3,7 @@
 ## Here are some articles we found useful:
 - https://www.gamasutra.com/blogs/MichaelKissner/20151027/257369/Writing_a_Game_Engine_from_Scratch__Part_1_Messaging.php
 - https://en.wikipedia.org/wiki/Game_engine
+    - "The core functionality typically provided by a game engine includes a rendering engine ("renderer") for 2D or 3D graphics, a physics engine or collision detection (and collision response), sound, scripting, animation, artificial intelligence, networking, streaming, memory management, threading, localization support, scene graph..."
 
 ## Essential Reading:
 - https://www.gameenginebook.com/

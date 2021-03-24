@@ -1,7 +1,7 @@
 ## Milestone #1 Research (completed by late April/May)
 - Book
 - 5-10 Articles
-- Vulkan vibe, articles/code samples
+- Metal vibe, articles/code samples
 
 ## Milestone #2 Architectural Design (completed by mid June)
 - Messaging System

@@ -6,8 +6,9 @@
 
 ## Essential Reading:
 - https://www.gameenginebook.com/
-- https://raw.githubusercontent.com/Overv/VulkanTutorial/master/ebook/Vulkan%20Tutorial%20en.pdf
+- https://www.amazon.com/Game-Physics-Engine-Development-Commercial-Grade/dp/0123819768
+- https://tinyurl.com/realtime-collision-textbook
 
 ## Miscellaneous:
-- https://github.com/vulkano-rs/vulkano
+- https://github.com/gfx-rs/metal-rs
 - https://github.com/bevyengine/bevy

@@ -5,6 +5,7 @@
 - [Wikipedia - Game Engine](https://en.wikipedia.org/wiki/Game_engine)
     - "The core functionality typically provided by a game engine includes a rendering engine ("renderer") for 2D or 3D graphics, a physics engine or collision detection (and collision response), sound, scripting, animation, artificial intelligence, networking, streaming, memory management, threading, localization support, scene graph..."
 - [Wikipedia - Rendering (Computer Graphics)](https://en.wikipedia.org/wiki/Rendering_(computer_graphics))
+- [Wikipedia - Graphics Pipeline](https://en.wikipedia.org/wiki/Graphics_pipeline)
 
 ## Essential Reading (not necessarily cover to cover):
 - [Game Engine Architecture](https://www.gameenginebook.com/)

@@ -9,6 +9,7 @@
 
 ## Essential Reading (not necessarily cover to cover):
 - [Game Engine Architecture](https://www.gameenginebook.com/)
+- [Real-Time Rendering](https://tinyurl.com/realtime-rendering)
 - [Physics Engine Development](https://www.amazon.com/Game-Physics-Engine-Development-Commercial-Grade/dp/0123819768)
 - [Real time-Collision Detection & Handling](https://tinyurl.com/realtime-collision-textbook)
 

@@ -17,10 +17,11 @@
 ## Libraries to Possibly Use
 - [Rust bindings for Metal](https://github.com/gfx-rs/metal-rs)
 - [Linear algebra library for Rust (Includes Quaternions)](https://github.com/dimforge/nalgebra)
-- [Array library with optional BLASS support](https://github.com/rust-ndarray/ndarray)
+- [Rust array library with optional BLAS support](https://github.com/rust-ndarray/ndarray)
 
 ## Documentation
 - [Metal API Documentation](https://developer.apple.com/documentation/metal/)
+- [Rust Documentation](https://doc.rust-lang.org/book/)
 
 ## Tutorials
 - [Beginning Game Engine Development With Metal](https://www.raywenderlich.com/books/metal-by-tutorials/v2.0)

@@ -7,15 +7,25 @@
 - [Wikipedia - Rendering (Computer Graphics)](https://en.wikipedia.org/wiki/Rendering_(computer_graphics))
 - [Wikipedia - Graphics Pipeline](https://en.wikipedia.org/wiki/Graphics_pipeline)
 
-## Essential Reading (not necessarily cover to cover):
+## Key Readings (not necessarily cover to cover):
 - [Game Engine Architecture](https://www.gameenginebook.com/)
+- [Foundations of Game Engine Development, Volume 1 & 2](https://foundationsofgameenginedev.com/)
 - [Real-Time Rendering](https://tinyurl.com/realtime-rendering)
 - [Physics Engine Development](https://www.amazon.com/Game-Physics-Engine-Development-Commercial-Grade/dp/0123819768)
 - [Real time-Collision Detection & Handling](https://tinyurl.com/realtime-collision-textbook)
 
-## Miscellaneous:
-- [Metal API Documentation](https://developer.apple.com/documentation/metal/)
+## Libraries to Possibly Use
 - [Rust bindings for Metal](https://github.com/gfx-rs/metal-rs)
+- [Linear algebra library for Rust (Includes Quaternions)](https://github.com/dimforge/nalgebra)
+- [Array library with optional BLASS support](https://github.com/rust-ndarray/ndarray)
+
+## Documentation
+- [Metal API Documentation](https://developer.apple.com/documentation/metal/)
+
+## Tutorials
+- [Beginning Game Engine Development With Metal](https://www.raywenderlich.com/books/metal-by-tutorials/v2.0)
+
+## Miscellaneous:
 - [Example of a Rust based game engine](https://github.com/bevyengine/bevy)
 - Game Engine Architecture Diagram:
 
